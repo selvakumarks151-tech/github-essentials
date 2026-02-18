@@ -20,3 +20,6 @@ I hope to learn collaborative development workflows, version control best practi
 
 ## Fun Fact
 I enjoy solving coding challenges and continuously improving my technical skills.
+
+## about me
+i have completed all the mastered proramming in cpp, pythn etc
